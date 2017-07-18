@@ -79,24 +79,28 @@ _finishing a playable build_
   * ~~Develop plan for core game mechanic and how to create it by Thursday.~~
     * Core game reflection mechanic will be done through enum, and SKspritenodes, and 
   * Decide which generating platform templates to use in x-code (1 hour)
+    * idealized first level created
+    * MVP will consist of only continuous unvaried platform without falling death mechanism.
   * Adjust unit metrics to match super Mario run and jetpack joyride (1 hour)
+    *
 * Wednesday: programming level design
   * Meet with Tasso’s to get input about programming level design and game mechanic (1 hour)
   * Continue programming level design and game mechanic (4 hours)
+    *Program Hero Mechanic (1 hour)
+    *Program GameScene Mechanic (1 hour)
+    *Program Program Enemy Mechanic (2 hours)
 * Thursday: Programming Level Design
   * Programming level design and game mechanic (5 hours)
-
-  * 1 Program physics
-  * 2 Program Home screen
-  *  3 Program score counter
-  * 4 flexibility time
-  * 5 Finish programming level design
+    *Program physics for nodes (1 hour)
+    *Program Home screen (1 hour)
+    *Program score counter ( 1 hour)
+    *flexibility time 2 (hours)
 * Friday: Finish Programming Level Design
-  *  1 Finish programming level design
-  *  2 Finish programming level design
-  *  3 flexibility time
-  * 4 flexibility time
-  * 5 flexibility time
+    *Finish programming level design
+    *Finish programming level design
+    *flexibility time
+    *flexibility time
+    *flexibility time
 
 #### Week 2
 * [goals for the week, should be finishing all core gameplay]
