@@ -70,13 +70,14 @@ _finishing a playable build_
 * [goals for the week, should be planning game and finishing a playable game]
 
 * Monday: prototyping
-  * Finish prototyping modulars core design templates for scene (4 hours)
-  * Get design feedback from Tassos and others (1 hour)
+  * ~~Finish prototyping modulars core design templates for scene (4 hours)~~
+  * ~~Get design feedback from Tassos and others (1 hour)~`
 * Tuesday: Complete prototype with all necessary design for first level
-  * Make Prototypes for all generating platforms (platform)
-  * Make Prototypes for all generating platforms (enemies)
+  * ~~Make Prototypes for all generating platforms (platform)~~
+  * ~~Make Prototypes for all generating platforms (enemies)~~
   * Make Prototypes for all generating platforms (coins)
-  * Develop plan for core game mechanic and how to create it by Thursday.
+  * ~~Develop plan for core game mechanic and how to create it by Thursday.~~
+    * Core game reflection mechanic will be done through enum, and SKspritenodes, and 
   * Decide which generating platform templates to use in x-code (1 hour)
   * Adjust unit metrics to match super Mario run and jetpack joyride (1 hour)
 * Wednesday: programming level design
@@ -85,50 +86,50 @@ _finishing a playable build_
 * Thursday: Programming Level Design
   * Programming level design and game mechanic (5 hours)
 
-#### 1 Program physics
-#### 2 Program Home screen
-#### 3 Program score counter
-#### 4 flexibility time
-#### 5 Finish programming level design
+  * 1 Program physics
+  * 2 Program Home screen
+  *  3 Program score counter
+  * 4 flexibility time
+  * 5 Finish programming level design
 * Friday: Finish Programming Level Design
-#### 1 Finish programming level design
-#### 2 Finish programming level design
-#### 3 flexibility time
-#### 4 flexibility time
-#### 5 flexibility time
+  *  1 Finish programming level design
+  *  2 Finish programming level design
+  *  3 flexibility time
+  * 4 flexibility time
+  * 5 flexibility time
 
 #### Week 2
 * [goals for the week, should be finishing all core gameplay]
 * Monday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 
+  * 2
+  * 3
+  * 4
+  * 5
 * Tuesday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Wednesday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Thursday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Friday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 
 
 #### Week 3
@@ -139,67 +140,67 @@ _submitting to the App Store_
 * [goals for the week]
 
 * Monday:
-#### 1 Starting Polish
-#### 2 Polishing level design
-#### 3 Polishing animations
-#### 4 Polishing sound design
-#### 5 Polishing
+  * 1 Starting Polish
+  * 2 Polishing level design
+  * 3 Polishing animations
+  * 4 Polishing sound design
+  * 5 Polishing
 * Tuesday:
-#### 1 Polishing 
-#### 2 Polishing
-#### 3 Polishing
-#### 4 Polishing
-#### 5 Polishing
+  * 1 Polishing 
+  * 2 Polishing
+  * 3 Polishing
+  * 4 Polishing
+  * 5 Polishing
 * Wednesday:
-#### 1 Polishing 
-#### 2 Polishing
-#### 3 Polishing
-#### 4 Polishing
-#### 5 Finishing up Polish
+  * 1 Polishing 
+  * 2 Polishing
+  * 3 Polishing
+  * 4 Polishing
+  * 5 Finishing up Polish
 * Thursday:
-#### 1 Meeting with tassos on how to submit on the app store
-#### 2 Submitting on the app store
-#### 3 Submitting on the app store
-#### 4 Submitting on the app store
-#### 5 Submitting on the app store
+  * 1 Meeting with tassos on how to submit on the app store
+  * 2 Submitting on the app store
+  * 3 Submitting on the app store
+  * 4 Submitting on the app store
+  * 5 Submitting on the app store
 * Friday:
-#### 1 Submitting on the app store
-#### 2 Submitting on the app store
-#### 3 Submitting on the app store
-#### 4 Submitting on the app store
-#### 5 Submitting on the app store
+  * 1 Submitting on the app store
+  * 2 Submitting on the app store
+  * 3 Submitting on the app store
+  * 4 Submitting on the app store
+  * 5 Submitting on the app store
 
     #### Week 4
 * Monday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Tuesday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Wednesday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Thursday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 * Friday:
-#### 1
-#### 2
-#### 3
-#### 4
-#### 5
+  * 1
+  * 2
+  * 3
+  * 4
+  * 5
 
 
 [Back to top ^](#)
