@@ -72,7 +72,7 @@ _finishing a playable build_
 Monday: prototyping
     1 finish prototyping level design
     2 finish prototyping level design
-     3 finish prototyping level design 
+    3 finish prototyping level design 
     4 finish prototyping level design
     5 user testing
 Tuesday: Complete prototype with all necessary design for first level
