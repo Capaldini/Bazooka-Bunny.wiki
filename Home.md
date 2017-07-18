@@ -69,17 +69,17 @@ _planing your game_
 _finishing a playable build_
 * [goals for the week, should be planning game and finishing a playable game]
 
-Monday: prototyping
-##### 1 finish prototyping level design
-##### 2 finish prototyping level design
-##### 3 finish prototyping level design 
-##### 5 user testing
-Tuesday: Complete prototype with all necessary design for first level
-#### 1 Make Prototypes for all generating platforms (platform)
-#### 2 Make Prototypes for all generating platforms (enemies)
-#### 3 Make Prototypes for all generating platforms (coins)
-#### 4 Decide which generating platform templates to use in x-code
-#### 5 Adjust unit metrics to match super Mario run and jetpack joyride
+* Monday: prototyping
+  * 1 finish prototyping level design
+  * 2 finish prototyping level design
+  * 3 finish prototyping level design 
+  * 5 user testing
+* Tuesday: Complete prototype with all necessary design for first level
+  * 1 Make Prototypes for all generating platforms (platform)
+  * 2 Make Prototypes for all generating platforms (enemies)
+  * 3 Make Prototypes for all generating platforms (coins)
+  * 4 Decide which generating platform templates to use in x-code
+  * 5 Adjust unit metrics to match super Mario run and jetpack joyride
 Wednesday: programming level design
 #### 1 meet with Tasso’s to get input about programming level design
 #### 2 Begin programming level design
