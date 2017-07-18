@@ -104,13 +104,13 @@ _finishing a playable build_
 
 #### Week 2
 * [goals for the week, should be finishing all core gameplay]
-* Monday:
+* Monday: Refine Spritekit mirroring mechanic
   * 
-  * 2
-  * 3
-  * 4
-  * 5
-* Tuesday:
+  * 
+  * 
+  * 
+  * 
+* Tuesday: Refine Physics for game for playability
   * 1
   * 2
   * 3
