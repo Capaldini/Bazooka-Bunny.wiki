@@ -70,11 +70,11 @@ _finishing a playable build_
 * [goals for the week, should be planning game and finishing a playable game]
 
 Monday: prototyping
-    1 finish prototyping level design
-    2 finish prototyping level design
-    3 finish prototyping level design 
-    4 finish prototyping level design
-    5 user testing
+#### 1 finish prototyping level design
+#### 2 finish prototyping level design
+#### 3 finish prototyping level design 
+#### 4 finish prototyping level design
+#### 5 user testing
 Tuesday: Complete prototype with all necessary design for first level
     1 Make Prototypes for all generating platforms (platform)
     2 Make Prototypes for all generating platforms (enemies)
