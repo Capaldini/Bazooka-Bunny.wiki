@@ -24,8 +24,7 @@ Welcome to the Bazooka-Bunny wiki!
 
 #### Objective
 [explain the goal of the game]
-Collect as many coins as possible without getting hit by enemies
-Travel as far as possible without getting hit by enemies
+spend as much time as possible sliding over obstacles.
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
@@ -47,7 +46,7 @@ One moves across the screen in a similar manner to jetpack joyride accept ones r
 
 #### Controls/Input
 [describe the control scheme used in the game]
-	the controls in the game are tap to jump.d
+Single finger tap to jump on obstacles. Tap on main menu to start game. Tap on restart button to reload level.
 
 #### Classes/SKS
 * Classes
@@ -59,6 +58,13 @@ One moves across the screen in a similar manner to jetpack joyride accept ones r
 
 * SKS
   * [list SKS files you will need to create]
+  * MainMenu.sks
+  * GameScene.sks
+  * Hero.sks
+  * Enemy.sks
+  * Level_1.sks
+  * NotYet.sks
+
 
 [Back to top ^](#)
 
@@ -110,9 +116,10 @@ _finishing a playable build_
   * Finish Design Document
   * Program Mirroring mechanic (5 hours)
 * Tuesday: Refine final design
+  * Program high score counter
   * Pick font for final design (Raleway - Oswald - Dosis) (30 minutes)
   * Make restart text a child of the button (30 minutes)
-  * Fix Jump Glitch (2 hours)
+  * Fix Jump Glitch (1 hours)
   * Improve Tactile Responsiveness (1 hour)
   * Add Sound mechanic using AV Foundation(1 hour)
 * Wednesday: Refine final design
@@ -147,12 +154,13 @@ _submitting to the App Store_
   * Meeting with tassos on how to submit on the app store (1 hour)
   * Polish ending to first level (4 hours)
 * Friday:
-  * Finish Polishing ending to first level (1 hours)
-  * Submit to the App Store (4 hours)
+  * Adding Firebase/facebook login - [2-3 days]
+   *Setting up firebase account and installing pods - [½ day]
+   *creating database for highscore and linking it to the app - [½ day]
+
 
     #### Week 4
 * Monday:
-  * 1
   * 2
   * 3
   * 4
