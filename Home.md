@@ -142,53 +142,44 @@ _submitting to the App Store_
 * [goals for the week]
 
 * Monday:
-  * Polish aesthetics of regular gameplay (4 hours)
+  * Polish aesthetics of regular gameplay (2 hours)
   * Apply suggestions from last weeks user testing (1 hour)
+  * Polish aesthetics for restart button and Main Menu (2 hours)
 
-* Tuesday:
-  * Polish aesthetics for Main Menu (5 hours)
-
+* Tuesday: Firebase - 
+  ** Adding Firebase/facebook login
+	*Setting up firebase account and installing pods (2 hours)
+	*creating database for highscore and linking it to the app (2 hours)
+	*linking game with facebook sdk and getting login working (1 hour)
+	*getting facebook accounts/score to the firebase database via the game  (2 hours)
 * Wednesday:
-  * Polish aesthetics for Restart Panel (5 hours)
+  * Persistent “saved” high score load to firebase (2 hours)
+  * Display leaderboard with other friends high scores (2 hours)
+  * Add analytics (1 hour)
 * Thursday:
   * Meeting with tassos on how to submit on the app store (1 hour)
   * Polish ending to first level (4 hours)
 * Friday:
-  * Adding Firebase/facebook login - [2-3 days]
-   *Setting up firebase account and installing pods - [½ day]
-   *creating database for highscore and linking it to the app - [½ day]
+  * Adding Firebase/facebook login
+     *Setting up firebase account and installing pods (2 hours)
+     *creating database for Highscore and linking it to the app (3 hours)
 
 
-    #### Week 4
+    #### Week 4 _submitting to the App Store_
+
 * Monday:
-  * 2
-  * 3
-  * 4
-  * 5
+  * Finalize with user testing and make sure all features are working as intended. (3 hours)
+  * Make sure all credits are attributed in a credit scene. (2 hours)
 * Tuesday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
+  * Apple developer account and certificates are set up and ready for submission. (3 hours)
+  * Create screenshots for all device sizes supported (2 hours)
 * Wednesday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
+  * Write out documentation for app store (2 hours)
+  * Work out a presentable icon for the iOS desktop screen (3 hours)
 * Thursday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
+  * Work out information/payment for developer account ( 3 hours)
+  * Flexibility time for delays (2 hours)
 * Friday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
-
+  * Flexibility time for delays (5 hours)
 
 [Back to top ^](#)
