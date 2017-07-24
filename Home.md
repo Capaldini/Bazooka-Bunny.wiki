@@ -52,6 +52,11 @@ One moves across the screen in a similar manner to jetpack joyride accept ones r
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+  * GamGameScene.swift - Core game loop and functionality
+  * Hero.swift - Hero art and animation
+  * Enemy.swift - Enemy/Obstacle art and animation
+  * Level_1.swift - level 1 Art and Animation
+
 * SKS
   * [list SKS files you will need to create]
 
@@ -78,62 +83,48 @@ _finishing a playable build_
   * Make Prototypes for all generating platforms (coins)
   * ~~Develop plan for core game mechanic and how to create it by Thursday.~~
     * Core game reflection mechanic will be done through enum, and SKspritenodes, and 
-  * Decide which generating platform templates to use in x-code (1 hour)
-    * idealized first level created
-    * MVP will consist of only continuous unvaried platform without falling death mechanism.
-  * Adjust unit metrics to match super Mario run and jetpack joyride (1 hour)
+  * ~~Decide which generating platform templates to use in x-code (1 hour)~~
+    * ~~idealized first level created~~
+    * ~~MVP will consist of only continuous unvaried platform without falling death mechanism.~~
+  * ~~Adjust unit metrics to match super Mario run and jetpack joyride (1 hour)~~
     *
 * Wednesday: programming level design
-  * Meet with Tasso’s to get input about programming level design and game mechanic (1 hour)
-  * Continue programming level design and game mechanic (4 hours)
-    *Program Hero Mechanic (1 hour)
-    *Program GameScene Mechanic (1 hour)
-    *Program Program Enemy Mechanic (2 hours)
+  * ~~Meet with Tasso’s to get input about programming level design and game mechanic (1 hour)~~
+  * ~~Continue programming level design and game mechanic (4 hours)~~
+    *~~Program Hero Mechanic (1 hour)~~
+    *~~Program GameScene Mechanic (1 hour)~~
+    *~~Program Program Enemy Mechanic (2 hours)~~ (decided not go do with enemy mechanic)
 * Thursday: Programming Level Design
   * Programming level design and game mechanic (5 hours)
-    *Program physics for nodes (1 hour)
+    *~~Program physics for nodes (1 hour)~~
     *Program Home screen (1 hour)
     *Program score counter ( 1 hour)
-    *flexibility time 2 (hours)
+    *~~flexibility time (2 hours)~~
 * Friday: Finish Programming Level Design
-    *Finish programming level design
-    *Finish programming level design
-    *flexibility time
-    *flexibility time
-    *flexibility time
+    *Finish programming level design (2hours)
+    *~~flexibility time (3 hours)
 
 #### Week 2
 * [goals for the week, should be finishing all core gameplay]
 * Monday: Refine Spritekit mirroring mechanic
-  * 
-  * 
-  * 
-  * 
-  * 
-* Tuesday: Refine Physics for game for playability
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
-* Wednesday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
-* Thursday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
-* Friday:
-  * 1
-  * 2
-  * 3
-  * 4
-  * 5
+  * Finish Design Document
+  * Program Mirroring mechanic (5 hours)
+* Tuesday: Refine final design
+  * Pick font for final design (Raleway - Oswald - Dosis) (30 minutes)
+  * Make restart text a child of the button (30 minutes)
+  * Fix Jump Glitch (2 hours)
+  * Improve Tactile Responsiveness (1 hour)
+  * Add Sound mechanic using AV Foundation(1 hour)
+* Wednesday: Refine final design
+  * Add panel for "high score and restart"after dying (3 hours)
+  * Add main Menu for game (2 hours)
+* Thursday: add artwork into final design
+  * Add artwork to replace primitive sprites. (4 hours)
+* Friday: User testing
+  * Figure out how to render game MVP on phone (2 hours)
+  * Make list of questions for user testing session (1 hour)
+  * User Testing: Get feedback on ways to improve MVP for Launch (2 hours)
+
 
 
 #### Week 3
@@ -144,35 +135,20 @@ _submitting to the App Store_
 * [goals for the week]
 
 * Monday:
-  * 1 Starting Polish
-  * 2 Polishing level design
-  * 3 Polishing animations
-  * 4 Polishing sound design
-  * 5 Polishing
+  * Polish aesthetics of regular gameplay (4 hours)
+  * Apply suggestions from last weeks user testing (1 hour)
+
 * Tuesday:
-  * 1 Polishing 
-  * 2 Polishing
-  * 3 Polishing
-  * 4 Polishing
-  * 5 Polishing
+  * Polish aesthetics for Main Menu (5 hours)
+
 * Wednesday:
-  * 1 Polishing 
-  * 2 Polishing
-  * 3 Polishing
-  * 4 Polishing
-  * 5 Finishing up Polish
+  * Polish aesthetics for Restart Panel (5 hours)
 * Thursday:
-  * 1 Meeting with tassos on how to submit on the app store
-  * 2 Submitting on the app store
-  * 3 Submitting on the app store
-  * 4 Submitting on the app store
-  * 5 Submitting on the app store
+  * Meeting with tassos on how to submit on the app store (1 hour)
+  * Polish ending to first level (4 hours)
 * Friday:
-  * 1 Submitting on the app store
-  * 2 Submitting on the app store
-  * 3 Submitting on the app store
-  * 4 Submitting on the app store
-  * 5 Submitting on the app store
+  * Finish Polishing ending to first level (1 hours)
+  * Submit to the App Store (4 hours)
 
     #### Week 4
 * Monday:
