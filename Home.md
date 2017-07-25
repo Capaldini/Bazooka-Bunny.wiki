@@ -117,7 +117,7 @@ _finishing a playable build_
   * Program Mirroring mechanic (5 hours)
 * Tuesday: Refine final design
   * Program high score counter
-  * Pick font for final design (Raleway - Oswald - Dosis) (30 minutes)
+  * Pick font for final design (Futura Condensed Medium) (30 minutes)
   * Make restart text a child of the button (30 minutes)
   * Fix Jump Glitch (1 hours)
   * Improve Tactile Responsiveness (1 hour)
