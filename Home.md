@@ -104,31 +104,31 @@ _finishing a playable build_
   * Programming level design and game mechanic (5 hours)
     *~~Program physics for nodes (1 hour)~~
     *Program Home screen (1 hour)
-    *Program score counter ( 1 hour)
+    *~~Program score counter ( 1 hour)~~
     *~~flexibility time (2 hours)~~
 * Friday: Finish Programming Level Design
     *Finish programming level design (2hours)
-    *~~flexibility time (3 hours)
+    *~~flexibility time (3 hours)~~
 
 #### Week 2
 * [goals for the week, should be finishing all core gameplay]
 * Monday: Refine Spritekit mirroring mechanic
-  * Finish Design Document
-  * Program Mirroring mechanic (5 hours)
+  * ~~Finish Design Document~~
+  * ~~Program Mirroring mechanic (5 hours)~~
 * Tuesday: Refine final design
   * Program high score counter
   * ~~Pick font for final design~~ (Futura Condensed Medium) (30 minutes)
-  * Make restart text a child of the button (30 minutes)
+  * ~~Make restart text a child of the button (30 minutes)~~
   * Fix Jump Glitch (1 hours)
   * Improve Tactile Responsiveness (1 hour)
-  * Add Sound mechanic using AV Foundation(1 hour)
+  * ~~Add Sound mechanic using AV Foundation(1 hour)~~
 * Wednesday: Refine final design
   * Add panel for "high score and restart"after dying (3 hours)
   * Add main Menu for game (2 hours)
 * Thursday: add artwork into final design
   * Add artwork to replace primitive sprites. (4 hours)
 * Friday: User testing
-  * Figure out how to render game MVP on phone (2 hours)
+  * ~~Figure out how to render game MVP on phone (2 hours)~~
   * Make list of questions for user testing session (1 hour)
   * User Testing: Get feedback on ways to improve MVP for Launch (2 hours)
 
